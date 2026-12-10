@@ -9,18 +9,14 @@
   "routes": [
     {
       "src": "/(.*)",
-      "dest": "/src"
-    }
-  ],
-  "headers": [
+      "headers": {
+        "X-Robots-Tag": "noindex, nofollow"
+      },
+      "continue": true
+    },
     {
-      "source": "/(.*)",
-      "headers": [
-        {
-          "key": "X-Robots-Tag",
-          "value": "noindex, nofollow"
-        }
-      ]
+      "src": "/(.*)",
+      "dest": "/src"
     }
   ]
 }
